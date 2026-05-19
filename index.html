@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>HR Policy Assistant</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+
+</head>
+<body>
+
+<div class="main-container">
+
+<div class="header">
+<h1>HR Policy Assistant</h1>
+<p>Cloud Employee Support Portal</p>
+</div>
+
+<div class="profile-card">
+
+<img src="assets/employee.png">
+
+<div>
+<h2>Welcome Employee</h2>
+<p>ID: EMP001</p>
+<p>Department: IT</p>
+</div>
+
+</div>
+
+<div class="dashboard">
+
+<div class="dash-card">
+<h3>Leave Balance</h3>
+<p>12 Days</p>
+</div>
+
+<div class="dash-card">
+<h3>WFH</h3>
+<p>2 Days/week</p>
+</div>
+
+<div class="dash-card">
+<h3>Office</h3>
+<p>9AM–6PM</p>
+</div>
+
+</div>
+
+
+<div class="quick-buttons">
+
+<button onclick="quickAsk('leave policy')">
+Leave
+</button>
+
+<button onclick="quickAsk('salary')">
+Salary
+</button>
+
+<button onclick="quickAsk('work from home')">
+WFH
+</button>
+
+<button onclick="quickAsk('holiday')">
+Holiday
+</button>
+
+<button onclick="quickAsk('company policies')">
+Policies
+</button>
+
+</div>
+
+
+<div class="chat-container">
+
+<div class="chat-box" id="chatBox">
+
+<div class="bot-message">
+👋 Hello Employee! Ask me about company policies.
+</div>
+
+</div>
+
+<div class="input-area">
+
+<input
+id="userInput"
+placeholder="Ask HR questions..."
+>
+
+<button onclick="sendMessage()">
+Send
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
